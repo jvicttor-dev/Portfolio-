@@ -3,11 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>João Victor · Portfólio</title>
+  <title>João Victor · Analista de Dados Júnior | Power BI e SQL</title>
+  <meta name="description" content="Portfólio de João Victor, analista de dados júnior: dashboards interativos em Power BI, SQL e Excel, com a leitura de negócio por trás de cada projeto." />
+  <link rel="canonical" href="https://jvicttor-dev.github.io/Portfolio-/" />
+  <meta name="theme-color" content="#0b0d12" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://jvicttor-dev.github.io/Portfolio-/" />
+  <meta property="og:title" content="João Victor · Analista de Dados Júnior" />
+  <meta property="og:description" content="Dashboards interativos em Power BI, SQL e Excel, com a leitura de negócio por trás de cada projeto." />
+  <meta property="og:image" content="https://jvicttor-dev.github.io/Portfolio-/assets/og-portfolio.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <main class="page">
@@ -23,8 +36,8 @@
         <div class="dash-cards">
           <span class="mini pie"></span>
           <span class="mini bars"></span>
-          <span class="mini line"></span>
-          <span class="mini kpi"></span>
+          <span class="mini line"><svg viewBox="0 0 70 48" fill="none"><path d="M9 36l14-12 12 7 14-17 12 6" stroke="#3d7ad6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="49" cy="14" r="4" fill="#5ad0c8"/></svg></span>
+          <span class="mini kpi"><svg viewBox="0 0 70 48" fill="none"><rect x="9" y="10" width="24" height="5" rx="2.5" fill="#b9cdea"/><rect x="9" y="20" width="40" height="10" rx="4" fill="#3d7ad6"/><path d="M9 40h12" stroke="#5ad0c8" stroke-width="4" stroke-linecap="round"/></svg></span>
         </div>
         <svg class="desk" viewBox="0 0 280 160" fill="none">
           <ellipse cx="210" cy="138" rx="70" ry="16" fill="#2b4a7a" opacity=".35"/>
@@ -39,7 +52,7 @@
           <circle cx="208" cy="48" r="10" fill="#f4c7a8"/>
         </svg>
       </div>
-      <button class="share" type="button" title="Compartilhar">
+      <button class="share" type="button" title="Compartilhar" aria-label="Compartilhar portfólio">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
           <path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>
@@ -50,8 +63,8 @@
     <section class="profile-card">
       <img class="avatar" src="assets/foto-avatar-400.jpg" srcset="assets/foto-avatar-200.jpg 200w, assets/foto-avatar-400.jpg 400w" sizes="92px" width="92" height="92" alt="Foto de perfil de João Victor" />
       <div class="profile-copy">
-        <h1>João Victor <span class="verified" title="Perfil">✓</span></h1>
-        <p class="headline">Analista de Dados | Dashboards | Power BI | SQL | Excel | IA</p>
+        <h1>João Victor</h1>
+        <p class="headline">Analista de Dados Júnior | Dashboards | Power BI | SQL | Excel | IA</p>
         <p class="meta">
           <span class="available">Disponível para receber oferta de emprego</span>
           <span class="dot">·</span>
@@ -65,7 +78,7 @@
         <article class="card">
           <h2><span class="ico">👤</span> Sobre</h2>
           <p id="about-short">
-            Sou estudante e estou iniciando minha trajetória na área de Análise de Dados e Business Intelligence, buscando transformar dados em informações que apoiem a tomada de decisões.
+            Transformo dados em dashboards que apoiam decisões, usando Power BI, SQL e Excel. Estou em início de carreira em Análise de Dados e Business Intelligence.
           </p>
           <div id="about-full" class="hidden about-more">
             <p>Tenho conhecimentos em Excel, SQL, MySQL e Power BI, e venho desenvolvendo projetos práticos para aprimorar minhas habilidades em análise, tratamento, modelagem e visualização de dados.</p>
@@ -74,7 +87,7 @@
             <p>🚀 Estou em constante aprendizado e aberto a novas oportunidades e desafios na área de dados.</p>
             <p>Tecnologias:<br />📊 Power BI | 🗄️ SQL/MySQL | 📈 Excel | 🔢 DAX | 📐 Modelagem de Dados</p>
           </div>
-          <button class="link-btn" id="about-toggle" type="button">Ver mais</button>
+          <button class="link-btn" id="about-toggle" type="button" aria-expanded="false" aria-controls="about-full">Ver mais</button>
         </article>
 
         <article class="card">
@@ -83,6 +96,10 @@
             <li>
               <span class="link-ico">in</span>
               <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-magalh%C3%A3es-/" target="_blank" rel="noopener noreferrer">linkedin.com/in/joão-victor-magalhães-</a>
+            </li>
+            <li>
+              <span class="link-ico">gh</span>
+              <a href="https://github.com/jvicttor-dev" target="_blank" rel="noopener noreferrer">github.com/jvicttor-dev</a>
             </li>
           </ul>
         </article>
@@ -116,20 +133,6 @@
         </article>
 
         <article class="card">
-          <h2>Experiência profissional</h2>
-          <ul class="timeline">
-            <li>
-              <strong>Cargo (me envie)</strong>
-              <span class="muted">Empresa · período</span>
-            </li>
-            <li>
-              <strong>Cargo anterior</strong>
-              <span class="muted">Empresa · período</span>
-            </li>
-          </ul>
-        </article>
-
-        <article class="card">
           <h2>Formação e cursos</h2>
           <ul class="timeline">
             <li>
@@ -157,15 +160,20 @@
 
       <section class="col-right">
         <section>
-          <h2 class="projects-title">📁 Projetos <small>(4)</small></h2>
+          <h2 class="projects-title">📁 Projetos <small>(5)</small></h2>
           <div class="projects">
             <article class="project project-real">
               <a class="project-media" href="https://app.powerbi.com/view?r=eyJrIjoiNjQzY2MxOGEtZTA5Ny00YTIxLWI5NzEtZmVhMTFhNjkyMTAyIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer" aria-label="Abrir o dashboard de vendas globais">
-                <img src="assets/dashboard-vendas-hero.webp" alt="Dashboard de Vendas Globais no Power BI com KPIs de vendas totais, crescimento YoY, ticket médio, vendas por categoria, contagem por país e média de desconto por subcategoria" width="1924" height="1072" decoding="async" fetchpriority="high" />
+                <img src="assets/dashboard-vendas-hero.webp" alt="Dashboard de Vendas Globais no Power BI com KPIs de vendas totais e ticket médio, distribuição por categoria, contagem por país e prioridade e média de desconto por subcategoria" width="1760" height="988" decoding="async" fetchpriority="high" />
               </a>
               <div class="project-body">
                 <h3>Dashboard de Vendas Globais</h3>
-                <p>Relatório interativo em Power BI com vendas totais, crescimento YoY, ticket médio e pedidos por região, com filtros por ano, segmento e país e visões por categoria e desconto.</p>
+                <p>Relatório interativo com 12,64 Mi em vendas (2011 a 2014), ticket médio e pedidos por região, com filtros por ano, segmento e país e visões por categoria e desconto.</p>
+                <ul class="project-tags" aria-label="Ferramentas utilizadas">
+                  <li>Power BI</li>
+                  <li>DAX</li>
+                  <li>Power Query</li>
+                </ul>
                 <div class="project-actions">
                   <button class="ghost details-btn" type="button" data-open="detalhes-01">Ver detalhes</button>
                   <a class="ghost primary" href="https://app.powerbi.com/view?r=eyJrIjoiNjQzY2MxOGEtZTA5Ny00YTIxLWI5NzEtZmVhMTFhNjkyMTAyIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer">Ver dashboard ao vivo →</a>
@@ -174,11 +182,15 @@
             </article>
             <article class="project project-real">
               <a class="project-media" href="https://app.powerbi.com/view?r=eyJrIjoiNGE4ZjY3YmYtNzg1YS00MWExLWFiYzctZTFhNzgxOGYxMzI0IiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer" aria-label="Abrir o dashboard comercial de desempenho">
-                <img src="assets/dashboard-comercial.webp" alt="Dashboard de Vendas com receita total de 22 Mi, 5 mil vendas, ticket médio de 4 mil e 63 mil pedidos, além de gráfico de receita por produto e evolução mensal" width="1814" height="1020" decoding="async" />
+                <img src="assets/dashboard-comercial.webp" alt="Dashboard de Vendas com receita total de 22 Mi, 5 mil vendas e ticket médio de 4 mil, além da distribuição por produto e da evolução mensal da receita" width="1814" height="1020" loading="lazy" decoding="async" />
               </a>
               <div class="project-body">
                 <h3>Dashboard Comercial — Desempenho de Vendas</h3>
-                <p>Painel executivo com receita, vendas, ticket médio e pedidos comparados ao período anterior, além de receita por produto, evolução mensal e filtros por categoria de mercado.</p>
+                <p>Painel executivo com receita, vendas e ticket médio comparados ao período anterior, além de distribuição por produto, evolução mensal e filtros por categoria de mercado.</p>
+                <ul class="project-tags" aria-label="Ferramentas utilizadas">
+                  <li>Power BI</li>
+                  <li>DAX</li>
+                </ul>
                 <div class="project-actions">
                   <button class="ghost details-btn" type="button" data-open="detalhes-02">Ver detalhes</button>
                   <a class="ghost primary" href="https://app.powerbi.com/view?r=eyJrIjoiNGE4ZjY3YmYtNzg1YS00MWExLWFiYzctZTFhNzgxOGYxMzI0IiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer">Ver dashboard ao vivo →</a>
@@ -187,11 +199,16 @@
             </article>
             <article class="project project-real">
               <a class="project-media" href="https://app.powerbi.com/view?r=eyJrIjoiZDhjN2EwNDMtMjE3MS00NTVhLWExM2ItNjcwZTEwZWFlOTFkIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer" aria-label="Abrir o dashboard de vendas com dados em SQL">
-                <img src="assets/dashboard-sql.webp" alt="Dashboard de Vendas com faturamento de 9,9 milhões, 2 mil vendas, ticket médio de 4,97 mil e 190 clientes ativos, com evolução trimestral, vendas por categoria e ranking dos 5 vendedores" width="1814" height="1020" decoding="async" />
+                <img src="assets/dashboard-sql.webp" alt="Dashboard de Vendas com faturamento de 9,9 milhões, 2 mil vendas, ticket médio de 4,97 mil e 190 clientes ativos, com faturamento por trimestre, vendas por categoria e ranking dos 5 vendedores" width="1760" height="990" loading="lazy" decoding="async" />
               </a>
               <div class="project-body">
                 <h3>Dashboard de Vendas — Análise com SQL</h3>
-                <p>Base relacional analisada com SQL (jan/2025 a set/2026): faturamento de R$ 9,97 Mi, crescimento de 31,9% YoY, clientes ativos, evolução trimestral e top 5 vendedores.</p>
+                <p>Base relacional analisada com SQL (jan/2025 a set/2026): faturamento de R$ 9,97 Mi, crescimento de 31,9% YoY, clientes ativos, visão por trimestre e top 5 vendedores.</p>
+                <ul class="project-tags" aria-label="Ferramentas utilizadas">
+                  <li>Power BI</li>
+                  <li>SQL</li>
+                  <li>DAX</li>
+                </ul>
                 <div class="project-actions">
                   <button class="ghost details-btn" type="button" data-open="detalhes-03">Ver detalhes</button>
                   <a class="ghost primary" href="https://app.powerbi.com/view?r=eyJrIjoiZDhjN2EwNDMtMjE3MS00NTVhLWExM2ItNjcwZTEwZWFlOTFkIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer">Ver dashboard ao vivo →</a>
@@ -200,14 +217,36 @@
             </article>
             <article class="project project-real">
               <a class="project-media" href="https://app.powerbi.com/view?r=eyJrIjoiYzUwZjZkYjItMGI5OS00ZGUzLThhNzEtYjllODI2NmUwMWJiIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer" aria-label="Abrir o dashboard de performance de vendas da área comercial">
-                <img src="assets/dashboard-performance.webp" alt="Dashboard de Performance de Vendas da área comercial com faturamento de 3,29 milhões, meta de 3,21 milhões, atingimento de 102,78 por cento, gauge de meta, semáforo, ranking da equipe e faturamento por trimestre" width="1874" height="1054" decoding="async" />
+                <img src="assets/dashboard-performance.webp" alt="Dashboard de Performance de Vendas da área comercial com faturamento de 3,29 milhões, meta de 3,21 milhões, atingimento de 102,78 por cento, gauge de meta, semáforo, ranking da equipe e faturamento por trimestre" width="1874" height="1054" loading="lazy" decoding="async" />
               </a>
               <div class="project-body">
                 <h3>Performance de Vendas — Área Comercial</h3>
                 <p>Acompanhamento individual do time comercial: faturamento, meta, atingimento e variação mensal, com gauge de meta, semáforo de status e ranking da equipe.</p>
+                <ul class="project-tags" aria-label="Ferramentas utilizadas">
+                  <li>Power BI</li>
+                  <li>DAX</li>
+                </ul>
                 <div class="project-actions">
                   <button class="ghost details-btn" type="button" data-open="detalhes-04">Ver detalhes</button>
                   <a class="ghost primary" href="https://app.powerbi.com/view?r=eyJrIjoiYzUwZjZkYjItMGI5OS00ZGUzLThhNzEtYjllODI2NmUwMWJiIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer">Ver dashboard ao vivo →</a>
+                </div>
+              </div>
+            </article>
+            <article class="project project-real">
+              <a class="project-media" href="https://app.powerbi.com/view?r=eyJrIjoiNWUxZjRjYzctNmZjYS00YjhmLThhNTEtMmY4ZWMwNDc4MTcwIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer" aria-label="Abrir o dashboard do aplicativo de caronas Bora Lá">
+                <img src="assets/dashboard-borala.webp" alt="Dashboard do app de caronas Bora Lá com 15.115 clientes, 76,4 por cento de contas ativas, 8,8 por cento de ativação da base, viagens por gênero, novos cadastros por mês e perfil de uso" width="1880" height="1057" loading="lazy" decoding="async" />
+              </a>
+              <div class="project-body">
+                <h3>Bora Lá — Aplicativo de Caronas</h3>
+                <p>Diagnóstico de um app de caronas em 3 páginas: 15,1 mil clientes, 8,8% de ativação, 2.362 viagens e R$ 25,9 mil de GMV, com foco em demanda, rotas e concentração.</p>
+                <ul class="project-tags" aria-label="Ferramentas utilizadas">
+                  <li>Power BI</li>
+                  <li>DAX</li>
+                  <li>Deneb</li>
+                </ul>
+                <div class="project-actions">
+                  <button class="ghost details-btn" type="button" data-open="detalhes-05">Ver detalhes</button>
+                  <a class="ghost primary" href="https://app.powerbi.com/view?r=eyJrIjoiNWUxZjRjYzctNmZjYS00YjhmLThhNTEtMmY4ZWMwNDc4MTcwIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer">Ver dashboard ao vivo →</a>
                 </div>
               </div>
             </article>
@@ -225,26 +264,25 @@
       <button class="modal-close" type="button" data-close aria-label="Fechar detalhes">×</button>
     </div>
     <div class="modal-body">
-      <p class="modal-lead">Um raio-x do desempenho comercial global, montado para responder em segundos onde a receita está concentrada — e onde ela está sendo perdida.</p>
+      <p class="modal-lead">Um raio-x do desempenho comercial global, montado para responder em segundos onde as vendas se concentram e onde o desconto pesa mais.</p>
 
       <h3>O desafio</h3>
       <p>A base reúne vendas de diversos países, três perfis de cliente (Consumidor, Corporativo e Home Office) e um histórico de 2011 a 2014. Sem uma camada analítica, comparar períodos e isolar os mercados mais rentáveis exigia trabalho manual em planilha, com risco de erro e sem padronização de cálculo.</p>
 
       <h3>O que o painel entrega</h3>
       <ul>
-        <li><strong>Comparativo ano a ano automático:</strong> o crescimento de +271,2% frente ao ano anterior aparece calculado e ao lado do valor absoluto, sem retrabalho.</li>
         <li><strong>KPIs consolidados:</strong> vendas totais de 12,64 Mi e ticket médio de 504,99 em destaque.</li>
-        <li><strong>Receita por categoria com participação:</strong> Suprimentos responde por 31,27 Mi (60,97% do total), seguida por Tecnologia (10,14 Mi / 19,77%) e Móveis (9,88 Mi / 19,26%).</li>
-        <li><strong>Pedidos por região:</strong> leitura da concentração geográfica da receita, com mercados como a Califórnia somando 0,46 Mi.</li>
-        <li><strong>Pedidos por país com criticidade:</strong> barras segmentadas em Alto, Médio, Baixo e Crítico, para priorizar mercado por esforço comercial.</li>
-        <li><strong>Média de desconto por subcategoria:</strong> evidencia onde a política comercial pesa mais no resultado (Tables, Binders, Machines, Chairs, Bookcases, Furnishings, Phones, Appliances, Fasteners, Storage, Envelopes, Supplies e Accessories).</li>
+        <li><strong>Registros de venda por categoria:</strong> Suprimentos reúne 31,27 mil registros (60,97% do total), seguida por Tecnologia (10,14 mil / 19,77%) e Móveis (9,88 mil / 19,26%).</li>
+        <li><strong>Pedidos por região:</strong> leitura da concentração geográfica das vendas, com mercados como a Califórnia somando 0,46 Mi.</li>
+        <li><strong>Pedidos por país e prioridade:</strong> barras segmentadas em Alto, Médio, Baixo e Crítico, para comparar volume e urgência entre mercados.</li>
+        <li><strong>Média de desconto por subcategoria:</strong> evidencia onde a política de desconto é mais agressiva (Tables, Binders, Machines, Chairs, Bookcases, Furnishings, Phones, Appliances, Fasteners, Storage, Envelopes, Supplies e Accessories).</li>
       </ul>
 
       <h3>Decisões que ele apoia</h3>
       <ul>
         <li>Em quais mercados concentrar esforço de vendas no próximo ciclo.</li>
-        <li>Qual categoria sustenta o faturamento e quais são complementares.</li>
-        <li>Onde o desconto está consumindo margem sem gerar volume proporcional.</li>
+        <li>Qual categoria concentra o volume de vendas e quais são complementares.</li>
+        <li>Quais subcategorias merecem revisão na política de desconto.</li>
       </ul>
 
       <div class="modal-facts">
@@ -268,15 +306,15 @@
       <button class="modal-close" type="button" data-close aria-label="Fechar detalhes">×</button>
     </div>
     <div class="modal-body">
-      <p class="modal-lead">A visão executiva do dia a dia comercial: quatro indicadores e dois recortes que explicam de onde vem o resultado do período.</p>
+      <p class="modal-lead">A visão executiva do dia a dia comercial: indicadores-chave e dois recortes que ajudam a explicar de onde vem o resultado do período.</p>
 
       <h3>O desafio</h3>
-      <p>Receita, volume, ticket e pedidos viviam em controles separados. Isso impedia responder rápido a uma pergunta simples e decisiva: o crescimento do período veio de vender mais ou de vender mais caro? Sem essa resposta, a conversa sobre meta e precificação fica no achismo.</p>
+      <p>Receita, volume e ticket viviam em controles separados. Isso impedia responder rápido a uma pergunta simples e decisiva: o crescimento do período veio de vender mais ou de vender mais caro? Sem essa resposta, a conversa sobre meta e precificação fica no achismo.</p>
 
       <h3>O que o painel entrega</h3>
       <ul>
-        <li><strong>Quatro KPIs com comparativo frente ao período anterior:</strong> Receita Total de 22 Mi (+19,3%), Quantidade de Vendas de 5 Mil (+18,7%), Ticket Médio de 4 Mil (+0,6%) e Total de Pedidos de 63 Mi (+18,6%).</li>
-        <li><strong>Receita por produto em visão de composição:</strong> Cadeira, Headset, Impressora, Monitor, Mouse, Notebook, Teclado e Webcam, mostrando o peso de cada item no faturamento.</li>
+        <li><strong>KPIs com comparativo frente ao período anterior:</strong> Receita Total de 22 Mi (+19,3%), Quantidade de Vendas de 5 mil (+18,7%) e Ticket Médio de 4 mil (+0,6%).</li>
+        <li><strong>Distribuição por produto:</strong> Cadeira, Headset, Impressora, Monitor, Mouse, Notebook, Teclado e Webcam aparecem equilibrados, entre 12,1% e 12,8% cada.</li>
         <li><strong>Evolução mês a mês da receita</strong>, de jan/2026 a jun/2026, para leitura de tendência e sazonalidade.</li>
         <li><strong>Filtros por categoria de mercado:</strong> Eletrônicos, Escritório, Móveis e Periféricos, permitindo isolar cada frente de negócio.</li>
       </ul>
@@ -320,8 +358,8 @@
       <h3>O que o painel entrega</h3>
       <ul>
         <li><strong>Indicadores do período (jan/2025 a set/2026):</strong> faturamento de R$ 9,97 Mi, 2,0 mil vendas, ticket médio de R$ 4,97 mil e 190 clientes ativos.</li>
-        <li><strong>Crescimento de 31,9% na comparação jan–set contra jan–set:</strong> recorte que isola o efeito de sazonalidade e compara períodos equivalentes.</li>
-        <li><strong>Evolução do faturamento por trimestre</strong>, com duas séries sobrepostas para comparação direta entre períodos.</li>
+        <li><strong>Crescimento de 31,9% na comparação jan–set contra jan–set:</strong> recorte que compara períodos equivalentes e reduz o efeito da sazonalidade.</li>
+        <li><strong>Faturamento por trimestre</strong>, para ler em que parte do ano o resultado se concentra.</li>
         <li><strong>Vendas por categoria:</strong> Monitores, Móveis, Periféricos, Áudio e Eletrônicos, evidenciando a concentração do resultado.</li>
         <li><strong>Ranking dos 5 melhores vendedores:</strong> Lucas Almeida, Fernanda Costa, Rafael Mendes, Marcos Henrique e Juliana Rocha, com leitura de produtividade individual.</li>
       </ul>
@@ -369,7 +407,7 @@
         <li><strong>Semáforo de meta:</strong> vermelho, amarelo e verde para leitura instantânea, sem precisar interpretar percentual.</li>
         <li><strong>Variação MoM:</strong> +12,68% em dez/25 contra nov/25, apoiada pela série mensal com a linha de meta em tracejado.</li>
         <li><strong>Ranking da equipe:</strong> todos os vendedores na mesma régua, cada barra com o marcador tracejado da meta — Samuel 102,8% · Caroline 108,8% · Kleber 91,8% · Solange 88,8% · Luciana 76,8%.</li>
-        <li><strong>Faturamento por trimestre:</strong> T4 a T1 na faixa de R$ 0,8 a R$ 0,9 Mi, evidenciando a tendência de queda ao longo do período.</li>
+        <li><strong>Faturamento por trimestre:</strong> no recorte de Samuel, o T4 é o maior trimestre (acima de R$ 0,9 Mi) e o T1, o menor (abaixo de R$ 0,8 Mi).</li>
       </ul>
 
       <h3>A leitura que o painel provoca</h3>
@@ -380,7 +418,7 @@
         <li>Quem entra em plano de ação imediato — Luciana (76,8%) e Solange (88,8%) concentram o esforço de recuperação.</li>
         <li>Como conduzir a conversa individual de acompanhamento, com os números na tela em vez de planilha.</li>
         <li>Se o critério de reconhecimento do time deve ser percentual de meta ou resultado absoluto.</li>
-        <li>Onde o ritmo do trimestre pede reforço antes do fechamento.</li>
+        <li>Em quais trimestres o ritmo pede reforço antes do fechamento.</li>
       </ul>
 
       <div class="modal-facts">
@@ -395,6 +433,56 @@
     </div>
   </dialog>
 
-  <script src="script.js?v=2"></script>
+  <dialog class="modal" id="detalhes-05" aria-labelledby="detalhes-05-titulo">
+    <div class="modal-head">
+      <div>
+        <span class="modal-kicker">Power BI + Deneb · Projeto 05</span>
+        <h2 id="detalhes-05-titulo">Bora Lá — Aplicativo de Caronas</h2>
+      </div>
+      <button class="modal-close" type="button" data-close aria-label="Fechar detalhes">×</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-lead">O app atraiu mais de 15 mil cadastros, mas poucos viraram viagem. Em três páginas (Cliente, Operação e Negócio), o painel mostra onde o caminho entre o cadastro e a carona trava e de que depende o valor transacionado.</p>
+
+      <h3>O desafio</h3>
+      <p>Número de cadastros não é sinônimo de uso. Era preciso separar o crescimento da base do uso real do app e responder a três perguntas: quem são os clientes e quantos de fato usam? Onde e quando as viagens acontecem? E de onde vem o valor transacionado (GMV)?</p>
+
+      <h3>O que o painel entrega</h3>
+      <ul>
+        <li><strong>Base e ativação:</strong> 15.115 contas cadastradas, 76,4% com status ativo, mas só 8,8% (1.336 clientes) já usaram o app. Os indicadores críticos recebem o selo “ATENÇÃO”.</li>
+        <li><strong>Perfil de uso:</strong> 13.779 clientes (91,2%) nunca usaram, 1.140 são só motoristas, 171 só passageiros e 25 fazem os dois papéis.</li>
+        <li><strong>Quem viaja × quem dirige:</strong> mulheres são 82% das viagens como passageiras, enquanto praticamente todas as viagens têm homens ao volante.</li>
+        <li><strong>Novos cadastros por mês:</strong> pico de 902 contas em abr/2023. O painel avisa que 7.550 clientes sem data de cadastro ficam fora do gráfico.</li>
+        <li><strong>Uso real:</strong> 2.362 viagens aprovadas, 186 passageiros e 40 motoristas com viagem, média de 12,7 viagens por passageiro e 50,5% de recorrência.</li>
+        <li><strong>Rotas:</strong> Betim → Belo Horizonte (1.182) e Belo Horizonte → Betim (1.105) somam 96,8% das viagens.</li>
+        <li><strong>Mapa de calor por dia e hora:</strong> viagens concentradas de segunda a sexta, em poucos horários de partida.</li>
+        <li><strong>Valor transacionado:</strong> GMV de R$ 25.880, com 95,2% gerado em 2023, ticket médio de R$ 10,96 e mediana de R$ 9,00.</li>
+        <li><strong>Concentração por motorista:</strong> curva acumulada em que um único motorista responde por 79,5% do GMV.</li>
+      </ul>
+
+      <h3>A leitura que o painel provoca</h3>
+      <p>O gargalo não está em atrair gente, e sim em ativar quem já se cadastrou. Ao mesmo tempo, quem usa tende a voltar: metade dos passageiros fez duas ou mais viagens. O risco está na concentração: o resultado depende de <strong>uma ligação entre duas cidades, um ano e um motorista</strong>.</p>
+
+      <h3>Decisões que ele apoia</h3>
+      <ul>
+        <li>Priorizar a ativação dos 13.779 cadastros que nunca usaram, antes de investir em novas contas.</li>
+        <li>Reduzir a dependência do motorista principal, ativando outros motoristas na mesma rota.</li>
+        <li>Testar expansão para além de Betim ↔ Belo Horizonte, partindo do perfil de viagem recorrente em dias úteis.</li>
+        <li>Equilibrar oferta e demanda: a base tem 5,9 motoristas para cada passageiro.</li>
+      </ul>
+
+      <div class="modal-facts">
+        <div><span>Ferramentas</span><strong>Power BI · DAX · Deneb</strong></div>
+        <div><span>Período do GMV</span><strong>2022 a jan/2026</strong></div>
+        <div><span>Páginas</span><strong>Cliente · Operação · Negócio</strong></div>
+        <div><span>Técnicas</span><strong>DAX · visuais em Deneb (Vega) · KPIs com alerta</strong></div>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <a class="ghost primary" href="https://app.powerbi.com/view?r=eyJrIjoiNWUxZjRjYzctNmZjYS00YjhmLThhNTEtMmY4ZWMwNDc4MTcwIiwidCI6ImMwNWY4NjQ5LWI5MjEtNDdkZi1hZjM0LTY4YTE4ZTc3MjU4NiJ9" target="_blank" rel="noopener noreferrer">Abrir dashboard ao vivo →</a>
+    </div>
+  </dialog>
+
+  <script src="script.js?v=3"></script>
 </body>
 </html>

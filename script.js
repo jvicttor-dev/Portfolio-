@@ -5,6 +5,7 @@ toggle?.addEventListener("click", () => {
   const open = !full.classList.contains("hidden");
   full.classList.toggle("hidden", open);
   toggle.textContent = open ? "Ver mais" : "Ver menos";
+  toggle.setAttribute("aria-expanded", String(!open));
 });
 
 document.querySelector(".share")?.addEventListener("click", async () => {
